@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(180deg, #eaf4ff, #f7fbff);
+  color: #0a2540;
+  display: flex;
+  justify-content: center;
+}
+
+/* กล่องหลัก */
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 28px 16px 40px;
+}
+
+/* รูปโปรไฟล์ */
+.avatar {
+  display: block;
+  margin: 0 auto 14px;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 3px solid #7cc4ff;
+  box-shadow: 0 4px 12px rgba(124, 196, 255, 0.4);
+}
+
+/* ชื่อ */
+h1 {
+  text-align: center;
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* bio */
+.bio {
+  text-align: center;
+  margin: 6px 0 22px;
+  color: #4f7fb0;
+  font-size: 0.95rem;
+}
+
+/* หมวดหมู่ */
+.section {
+  margin-bottom: 26px;
+}
+
+.section h2 {
+  font-size: 0.85rem;
+  color: #5f8fc2;
+  margin: 28px 0 14px;
+  padding-left: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* การ์ดลิงก์ */
+.link {
+  display: flex;              /* สำคัญ */
+  align-items: center;        /* จัดกลางแนวตั้ง */
+  justify-content: center;    /* จัดกลางแนวนอน */
+
+  background: #ffffff;
+  padding: 15px 18px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+
+  text-decoration: none;
+  color: #0a2540;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(80, 150, 255, 0.15);
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+
+.link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(80, 150, 255, 0.25);
+}
+
+/* ข้อความย่อย */
+.link .sub {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: normal;
+  color: #6c94c4;
+  margin-top: 4px;
+}
+
+/* Donate */
+.link.donate {
+  background: linear-gradient(135deg, #7cc4ff, #4da3ff);
+  color: #ffffff;
+}
+
+.link.donate:hover {
+  box-shadow: 0 10px 26px rgba(77, 163, 255, 0.45);
+}
+
+/* footer */
+footer {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #7fa8d6;
+  margin-top: 32px;
+}
